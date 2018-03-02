@@ -18,4 +18,4 @@
 # CS Dojo
 * [CS Dojo](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
 # 我婆
-! [](https://upload.wikimedia.org/wikipedia/zh/7/79/Rem_from_Re-Zero_Episode_7.png)
+![](https://upload.wikimedia.org/wikipedia/zh/7/79/Rem_from_Re-Zero_Episode_7.png)
